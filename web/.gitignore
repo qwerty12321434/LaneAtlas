@@ -1,0 +1,5 @@
+dist/
+.cache/
+.pnpm-store/
+*.png
+node-compile-cache/

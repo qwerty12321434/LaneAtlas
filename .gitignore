@@ -1,0 +1,35 @@
+# Rebuildable OpenLane-V2 data, point clouds and depth model
+/data/
+/dense/
+/points/
+/roads/
+*.onnx
+*.ply
+
+# Local dependencies and caches
+/.dml/
+/.runtime/
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Screenshots, benchmark outputs and logs
+/*.png
+/benchmark.json
+/frames.csv
+/scenes.csv
+/joins.csv
+/point-summary.csv
+*.log
+Thumbs.db
+.DS_Store
+
+/runs/
+/.workers/
+.pytest_cache/
+/demo-fusion.html
+/demo-fusion-v3.html
